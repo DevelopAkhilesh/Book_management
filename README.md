@@ -1,16 +1,54 @@
-# React + Vite
+# Book Store React Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and modern book store app built with React and Vite. Search for books by title or author, view details, and enjoy a responsive UI.
 
-Currently, two official plugins are available:
+## Features
+- List of books with cover, title, author, publish date, and description
+- Live search by title or author
+- Responsive card layout with hover effects
+- Friendly message when no books are found
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Getting Started
 
-## React Compiler
+### Prerequisites
+- Node.js (v16+ recommended)
+- npm
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Installation
+```bash
+npm install
+```
 
-## Expanding the ESLint configuration
+### Running the App
+```bash
+npm run dev
+```
+Visit the local URL shown in your terminal (usually http://localhost:5173).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+```
+project/
+	src/
+		components/
+			books/
+				Books.component.jsx
+				Books.component.css
+			home/
+				Home.jsx
+				Home.css
+		utils/
+			books.data.js
+		App.jsx
+		main.jsx
+	public/
+	index.html
+	package.json
+	vite.config.js
+```
+
+## Customization
+- Add or edit books in `src/utils/books.data.js`.
+- Adjust styles in `Books.component.css` and `Home.css`.
+
+## License
+MIT
